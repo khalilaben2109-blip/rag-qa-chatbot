@@ -1,0 +1,112 @@
+===========================================
+COMMANDES GITHUB - À COPIER-COLLER
+===========================================
+
+ÉTAPE 1: Créer le repository sur GitHub
+-----------------------------------------
+1. Aller sur: https://github.com/new
+2. Nom du repository: rag-qa-chatbot
+3. Description: RAG Q&A System - Coding Challenge
+4. Visibilité: PUBLIC ✓
+5. NE PAS cocher "Initialize with README"
+6. Cliquer sur "Create repository"
+
+
+ÉTAPE 2: Commandes Git (à exécuter dans le terminal)
+-----------------------------------------------------
+
+# Initialiser Git (si pas déjà fait)
+git init
+
+# Créer et basculer sur la branch challenge
+git checkout -b challenge/khalil-aben-boutaieb
+
+# Ajouter tous les fichiers
+git add .
+
+# Créer le commit
+git commit -m "Initial commit: RAG Q&A System - Complete implementation
+
+- Backend FastAPI with POST /ask endpoint
+- Frontend Next.js with chat interface
+- Full RAG pipeline (embeddings, chunking, FAISS vector store)
+- Docker support with docker.sh
+- Performance optimizations (< 1s response time)
+- Intelligent reformulation system
+- Timestamps and response time tracking
+- Complete documentation"
+
+# Lier au repository GitHub (REMPLACER YOUR_USERNAME)
+git remote add origin https://github.com/YOUR_USERNAME/rag-qa-chatbot.git
+
+# Pousser le code
+git push -u origin challenge/khalil-aben-boutaieb
+
+
+ÉTAPE 3: Vérifications
+-----------------------
+1. Aller sur: https://github.com/YOUR_USERNAME/rag-qa-chatbot
+2. Vérifier que le repository est PUBLIC
+3. Vérifier que la branch "challenge/khalil-aben-boutaieb" existe
+4. Vérifier que tous les fichiers sont présents
+
+
+ÉTAPE 4: Soumission
+-------------------
+Envoyer le lien du repository:
+https://github.com/YOUR_USERNAME/rag-qa-chatbot
+
+Branch: challenge/khalil-aben-boutaieb
+
+
+===========================================
+NOTES IMPORTANTES
+===========================================
+
+1. Remplacer YOUR_USERNAME par votre nom d'utilisateur GitHub
+
+2. Si vous avez l'authentification à deux facteurs:
+   - Créer un Personal Access Token
+   - GitHub → Settings → Developer settings → Personal access tokens
+   - Utiliser le token comme mot de passe
+
+3. Fichiers à ne pas pousser (déjà dans .gitignore):
+   - node_modules/
+   - __pycache__/
+   - .env (clé API déjà masquée)
+   - vectorstore/ (sera généré avec ./docker.sh ingest)
+
+4. Le vectorstore sera généré par le reviewer avec:
+   ./docker.sh ingest
+
+
+===========================================
+EXEMPLE COMPLET
+===========================================
+
+Si votre username GitHub est "khalilabenboutaieb":
+
+git remote add origin https://github.com/khalilabenboutaieb/rag-qa-chatbot.git
+git push -u origin challenge/khalil-aben-boutaieb
+
+Lien à envoyer:
+https://github.com/khalilabenboutaieb/rag-qa-chatbot
+
+
+===========================================
+AIDE
+===========================================
+
+Voir le guide complet: GUIDE_GITHUB.md
+Script automatique: setup-github.bat
+
+En cas de problème:
+- git status (voir l'état)
+- git log (voir les commits)
+- git branch (voir les branches)
+
+
+===========================================
+Date: 2025-12-04
+Status: Prêt pour soumission
+===========================================
